@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @morvi
-- 👀 I’m interested in coding and tech
+- 👀 I’m interested in coding and cyber security
 - 🌱 I’m currently learning web development and programming
 - 📫 How to reach me ...
 - 😄 Pronouns: male
